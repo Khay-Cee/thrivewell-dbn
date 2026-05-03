@@ -1,4 +1,4 @@
-# Thrivewell DBN — Student Mental Health Risk Modelling
+# Thrivewell DBN - Student Mental Health Risk Modelling
 
 A **Dynamic Bayesian Network (DBN)** that infers a hidden weekly mental-health
 risk state from longitudinal student well-being data, producing interpretable
@@ -36,7 +36,7 @@ encoding two pieces of structure:
 
 - **Within each week:** the hidden risk state generates the observable signs
   (depression, anxiety, sleep, etc.).
-- **Across weeks:** this week's risk depends on last week's risk — the
+- **Across weeks:** this week's risk depends on last week's risk - the
   **Markov property**, which lets the model reason about momentum rather than
   snapshots.
 
