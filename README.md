@@ -219,9 +219,6 @@ remains in the loop.
   the current smoothed mode.
 - Explore **self-explainable** architectures so that, alongside the risk
   score, the model surfaces *which observations drove this week's score*
-  — the same interpretability theme the
-  [6th Big Data Africa School](https://www.sarao.ac.za/researchandstudy/6th-big-data-africa-school/)
-  is investigating in medical-imaging AI.
 
 ---
 
